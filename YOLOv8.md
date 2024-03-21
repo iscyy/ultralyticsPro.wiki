@@ -8,4 +8,4 @@
 
 2024.03新增
 
-CBAM注意力机制：[👉YOLOv8+CBAM 网络结构配置文件](./ultralytics/cfg/models/cfg2024/YOLOv8-Attention/YOLOv8-CBAM.yaml)
+CBAM注意力机制：[👉YOLOv8+CBAM 网络结构配置文件](https://github.com/iscyy/ultralyticsPro/blob/dev/ultralytics/cfg/models/cfg2024/YOLOv8-Attention/YOLOv8-CBAM.yaml)
