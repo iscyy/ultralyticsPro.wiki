@@ -25,6 +25,9 @@ BasicRFB、
 ASPP、  
 SPPFCSPC  
 
+-------
+
+bilibili视频教程：[bilibili: https://space.bilibili.com/1532780812](https://space.bilibili.com/1532780812)
 
 -------------------------------
 
@@ -33,9 +36,9 @@ SPPFCSPC
 
 大部分改进点，已上传网络配置文件，只需要加上 ⭐**核心代码文件**，即可以一键运行。获取方式为：**订阅制**，畅享ultralyticsPro项目完整版。
 
-其中比较新的改进点 采取订阅制：目前内测阶段: ￥129
+其中比较新的改进点 采取订阅制：目前内测阶段: ⭐￥98 后续涨价
 
-🏅️详情了解，可以添加博主的联系方式 QQ：**2434798737** ⭐⭐⭐（或者点击链接 通过 👉[bilibili哔哩哔哩](https://space.bilibili.com/1532780812) 私信, 或者👉 [CSDN: 博主](https://yoloair.blog.csdn.net/) 私信）进行订阅
+🏅️详情了解，可以添加博主的联系方式 QQ：**2434798737** ⭐（或者点击链接 通过 👉[bilibili哔哩哔哩](https://space.bilibili.com/1532780812) 私信, 或者👉 [CSDN: 博主](https://yoloair.blog.csdn.net/) 私信）进行订阅
 
 -----
 
