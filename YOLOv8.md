@@ -7,7 +7,7 @@
 **改进YOLOv8项目**<br />本项目持续会更新一些免费的改进点，每周都会更新<br />
 
 3.22 免费更新
-注意力机制：[ultralytics/cfg/models/cfg2024/YOLOv8-Attention](https://github.com/iscyy/ultralyticsPro/tree/main/ultralytics/cfg/models/cfg2024/YOLOv8-Attention)
+注意力机制：[ultralytics/cfg/models/cfg2024/YOLOv8-Attention](https://github.com/iscyy/ultralyticsPro/tree/main/ultralytics/cfg/models/cfg2024/YOLOv8-Attention)  
 
 GAM 注意力机制、
 SA 注意力机制、
@@ -17,16 +17,18 @@ SOCA 注意力机制、
 CBAM 注意力机制、
 
 3.23 免费更新：
-金字塔结构：[ultralytics/cfg/models/cfg2024/YOLOv8-金字塔结构改进](https://github.com/iscyy/ultralyticsPro/blob/main/ultralytics/cfg/models/cfg2024/YOLOv8-%E9%87%91%E5%AD%97%E5%A1%94%E7%BB%93%E6%9E%84%E6%94%B9%E8%BF%9B/YOLOv8-ASPP.yaml)
+金字塔结构：[ultralytics/cfg/models/cfg2024/YOLOv8-金字塔结构改进](https://github.com/iscyy/ultralyticsPro/blob/main/ultralytics/cfg/models/cfg2024/YOLOv8-%E9%87%91%E5%AD%97%E5%A1%94%E7%BB%93%E6%9E%84%E6%94%B9%E8%BF%9B/YOLOv8-ASPP.yaml)  
+
 SPPELAN、
 SimSPPF、
 BasicRFB、
-ASPP
+ASPP、
+SPPFCSPC
 
 
 -------------------------------
 
-更多内容看下方
+更多新颖内容看下方
 
 其中比较新的改进点 采取订阅制：详情了解：[YOLOv8改进项目ultralyticsPro订阅说明](https://www.yuque.com/mangguoai-oaad7/ultralyticspro/yolov8)
 
