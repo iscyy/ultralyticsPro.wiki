@@ -80,6 +80,43 @@ bilibili视频教程：[bilibili: https://space.bilibili.com/1532780812](https:/
 
 -------------------------------
 
+### YOLOv8改进 - 目录（2024.03最新版本）
+
+主项目在 **UltralyticsPro** 项目中，点击链接即可
+[GitHub - iscyy/ultralyticsPro: 🔥🔥🔥专注于改进YOLOv8模型，NEW - YOLOv8 🚀 RT-DETR 🥇 in PyTorch >, Support to improve backbone, neck, head, loss, IoU, NMS and other modules🚀](https://github.com/iscyy/ultralyticsPro)
+
+---
+
+#### 4.1. IoU损失函数改进
+**项目内容链接👉：**[ultralyticsPro/YOLOv8-Loss](https://github.com/iscyy/ultralyticsPro/tree/main/ultralytics/cfg/models/cfg2024/YOLOv8-Loss)
+**说明：**
+[YOLOv8损失函数Loss改进（ultralyticsPro）](https://www.yuque.com/mangguoai-oaad7/gyvqf9/epr1fhzuultgwd6d?view=doc_embed)
+
+---
+
+#### 4.2 检测头Head改进
+**项目内容链接👉：**[ultralyticsPro/YOLOv8-Head](https://github.com/iscyy/ultralyticsPro/tree/main/ultralytics/cfg/models/cfg2024/YOLOv8-Head)
+**说明：**
+[YOLOv8检测头Head改进（ultralyticsPro）](https://www.yuque.com/mangguoai-oaad7/gyvqf9/nbimnvc2eshm36wa?view=doc_embed)
+
+---
+
+#### 4.3 主干网络改进Backbone
+**项目内容链接👉：**[ultralyticsPro/YOLOv8-Backbone](https://github.com/iscyy/ultralyticsPro/tree/main/ultralytics/cfg/models/cfg2024/YOLOv8-Backbone)
+**说明：**
+[YOLOv8主干Backbone改进（ultralyticsPro）](https://www.yuque.com/mangguoai-oaad7/gyvqf9/dfkisg9x477kltf4?view=doc_embed)
+
+---
+
+#### 4.4 特征融合网络改进Neck
+**项目内容链接👉：**[ultralyticsPro/YOLOv8-Neck](https://github.com/iscyy/ultralyticsPro/tree/main/ultralytics/cfg/models/cfg2024/YOLOv8-Neck)
+**说明：**
+[YOLOv8特征融合Neck改进（ultralyticsPro）](https://www.yuque.com/mangguoai-oaad7/gyvqf9/bwikh0og6eam5ikv?view=doc_embed)
+#### 4.5 金字塔结构改进Neck
+这部分比较简单，直接更新到[ultralyticsPro](https://github.com/iscyy/ultralyticsPro/tree/main)项目中
+
+#### 4.6 标签分配策略改进
+[YOLOv8标签分配策略改进（ultralyticsPro）](https://www.yuque.com/mangguoai-oaad7/ultralyticspro/usfhla4nzu1pio6z)
 
 **二、 改进YOLOv8 订阅内容**<br />
 
